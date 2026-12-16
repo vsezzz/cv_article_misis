@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Локальные данные, рабочие черновики и тяжёлые веса
+data/
+paper/
+results/runs/
+results/overnight_run.log
+*.pt
+*.pth
+*.npz
+*.onnx
+
+# Сборка и черновые PDF LaTeX (векторные графики в figures/ не игнорируются)
+article.pdf
+cv_article*.pdf
+*.aux
+*.log
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+build/
+
+# IDE и ОС
+.vscode/
+.DS_Store
+Thumbs.db

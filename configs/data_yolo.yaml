@@ -1,0 +1,6 @@
+path: .../data/yolo_clean
+train: train_aug/images
+val: val/images
+test: test/images
+names:
+  0: oil_spill

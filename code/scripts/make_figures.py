@@ -186,7 +186,7 @@ def make_fig1_dataset():
     items = [
         (dark_row, "(а) Тёмный вязкий разлив\n(реальный кадр)"),
         (rainb_row, "(б) Радужная плёнка\n(реальный кадр)"),
-        (empty_row, "(в) Сложный негатив\n(без разлива)"),
+        (empty_row, "(в) Сложный негатив\n(лужа воды, без разлива)"),
         (syn_row, "(г) Промышленный разлив\n(синтетический кадр)"),
     ]
 
@@ -292,7 +292,7 @@ def make_fig2_architecture():
     # Доказательная голова и гейтинг
     box(
         15.15, 4.75, 3.50, 2.95,
-        "Доказательная голова\nДирихле (EDL Head):\n$e = \\exp(z),\\ \\alpha = e + 1$\n$\\hat{p} = \\alpha_1 / S_D,\\ u = 2 / S_D$",
+        "Доказательная\nголова Дирихле:\n$e = \\exp(z),\\ \\alpha = e + 1$\n$\\hat{p} = \\alpha_1 / S_D,\\ u = 2 / S_D$",
         fc="#EAFAF1", ec="#1E8449", fs=8.4,
     )
     box(
@@ -365,7 +365,7 @@ def select_showcase_test_ids(test_rows: list[dict]) -> list[tuple[int, str]]:
         (dark_best["image_id"], "Тёмный разлив"),
         (rainb_best["image_id"], "Радужная плёнка"),
         (small_best["image_id"], "Малый разлив"),
-        (empty_best["image_id"], "Негатив"),
+        (empty_best["image_id"], "Негатив (лужа воды)"),
     ]
     id2name = {r["image_id"]: r["filename"] for r in test_rows}
     print("\nВыбранные кадры для Рис. 3 (seed 42):")
